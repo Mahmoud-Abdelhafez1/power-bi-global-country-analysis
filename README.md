@@ -6,6 +6,8 @@
 
 **Video Walkthrough:** [Watch Demo on Google Drive](https://drive.google.com/file/d/1mYR__azl7dSa7gGItMw7GjfXV7P8SWjp/view?usp=sharing)
 
+**Interactive Case Study:** [View on Portfolio Website](https://mahmoud-abdelhafez1.github.io/mahmoud-portfolio/projects/power-bi-country-comparison.html)
+
 ---
 
 ## 1. Project Overview
